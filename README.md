@@ -58,19 +58,11 @@ The goal of this project was to combine traditional code-collaboration features 
   bundle exec rspec
 ```
 
-## CI/CD
-
-GitHub Actions runs on every PR and push to `main`:
-- **Brakeman** — static security analysis
-- **Rubocop** — style linting
-- **importmap audit** — JS dependency vulnerability scan
-- **RSpec suite** — against a real Postgres service container
-
 ## Setup Instructions
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/code-critic.git
+git clone https://github.com/Fassih21/Code_Critic1.git
 cd code-critic
 ```
 
