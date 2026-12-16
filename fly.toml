@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for code-critic1 on 2026-12-16T18:33:23Z
+# fly.toml app configuration file generated for code-critic1 on 2026-12-16T19:03:13Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
 app = 'code-critic1'
-primary_region = 'iad'
+primary_region = 'sin'
 console_command = '/rails/bin/rails console'
 
 [build]
