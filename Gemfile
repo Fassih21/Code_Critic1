@@ -72,3 +72,5 @@ end
 
 
 gem "tailwindcss-rails", "~> 4.4"
+
+gem "dockerfile-rails", ">= 1.7", group: :development
